@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贝拉swag_贝拉swag个人资料_贝拉swag潮流风格解析</title>
+<meta name="description" content="贝拉swag是专注潮流态度与舞台表现力的个人品牌，提供贝拉swag造型解析、作品档案、粉丝互动与最新动态，展示真实、自信的贝拉swag风格。">
+<meta name="keywords" content="贝拉swag,贝拉swag资料,贝拉swag风格">
+<meta property="og:title" content="贝拉swag_贝拉swag个人资料_贝拉swag潮流风格解析">
+<meta property="og:description" content="了解贝拉swag的舞台风格、作品档案与粉丝互动内容，呈现真实自信的贝拉swag潮流态度。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a3cff;
+  --brand-deep:#4b1fb8;
+  --accent:#ff4d9d;
+  --ink:#15132a;
+  --ink-soft:#4a4763;
+  --line:#e2def2;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --shadow:0 18px 40px -22px rgba(75,31,184,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.85rem,4.6vw,3rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+section{padding:clamp(48px,7vw,88px) 0}
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:1px;
+  background:linear-gradient(100deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#ece7ff;color:var(--brand-deep);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(122,60,255,.35)}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 600px at 82% 8%,rgba(255,77,157,.22),transparent 60%),
+             radial-gradient(900px 500px at 8% 92%,rgba(122,60,255,.28),transparent 62%),
+             linear-gradient(160deg,#1a1040,#2b1668 55%,#3a1a86);
+  color:#fff;padding:clamp(56px,9vw,110px) 0 clamp(64px,9vw,118px);
+}
+.hero p{color:#d9d1ff}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  color:#e7e0ff;margin-bottom:1rem;
+}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,#ff9ecd,#b79bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),var(--accent));color:#fff;box-shadow:0 14px 28px -14px rgba(255,77,157,.8)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 34px -16px rgba(255,77,157,.9)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.6)}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.7);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#c6bcf5}
+/* section head */
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head p{margin-bottom:0}
+.kicker{
+  font-size:.8rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--brand);
+  font-weight:700;margin-bottom:.5rem;display:block;
+}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cbb9ff}
+.card h3{margin-bottom:.5rem}
+.card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:#efe9ff;padding:.2rem .6rem;border-radius:999px;margin-bottom:.7rem}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.5rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:linear-gradient(100deg,var(--brand),var(--accent));color:#fff;border-color:transparent}
+.chip:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(122,60,255,.35)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 220px;padding:.8rem 1.1rem;border-radius:14px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(122,60,255,.18)}
+.hint{font-size:.88rem;color:#8a86a6;flex:1 1 100%}
+/* works */
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-card img{aspect-ratio:16/10;object-fit:cover}
+.work-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.work-body h3{margin:0}
+.work-body p{font-size:.92rem;margin:0}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .85rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn[aria-pressed="true"]{background:#efe9ff;border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(122,60,255,.35)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.35rem;color:var(--brand);transition:transform .25s;line-height:1}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-q:focus-visible{outline:none;box-shadow:inset 0 0 0 3px rgba(122,60,255,.3)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.93rem;margin:0 0 1rem}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-deep)}
+.timeline span{font-size:.9rem;color:var(--ink-soft)}
+/* author band */
+.band{
+  background:linear-gradient(120deg,#1a1040,#40208f 60%,#7a3cff);
+  color:#fff;border-radius:28px;padding:clamp(28px,5vw,54px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,44px);align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#d6cdf7}
+.band-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,120%);
+  background:#1a1040;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 18px 40px -18px rgba(0,0,0,.7);z-index:99;transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+/* footer */
+footer{background:#120c2b;color:#b9b1dc;padding:clamp(40px,6vw,64px) 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer a{display:block;padding:.22rem 0;font-size:.92rem;color:#b9b1dc;transition:color .2s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#8b83b3}
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand);color:#fff}
+#toTop:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(122,60,255,.45)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(21,19,42,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:22px;padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:0 30px 60px -25px rgba(0,0,0,.6);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.93rem}
+.modal .close{
+  margin-top:.6rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.6rem 1.2rem;
+  cursor:pointer;font-family:inherit;font-size:.92rem;color:var(--ink-soft);
+}
+.modal .close:hover{border-color:var(--brand);color:var(--brand-deep)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:520px;margin:0 auto;transform:none}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4%;
+    box-shadow:0 20px 30px -22px rgba(75,31,184,.5);
+    max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  }
+  .nav-links.open{max-height:340px;padding:.8rem 4% 1rem}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  #toTop{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">贝拉swag</a>
+    <button class="burger" id="burger" aria-label="打开或关闭导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于贝拉swag</a>
+      <a href="#works">作品档案</a>
+      <a href="#style">风格解析</a>
+      <a href="#timeline">成长轨迹</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">粉丝互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Bella Swag Official</span>
+        <h1 id="heroTitle">贝拉swag：<em>把自信写进每一次亮相</em></h1>
+        <p>贝拉swag是一个以舞台表达力和潮流态度为核心的原创个人品牌。从街头参与到线上作品，贝拉swag始终强调真实的节奏感与鲜明辨识度，让每一次出场都拥有清晰的个人印记。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品档案</a>
+          <a class="btn btn-ghost" href="#style">了解风格解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>已发布作品</span></div>
+          <div><b>48.6万</b><span>稳定关注者</span></div>
+          <div><b>9</b><span>风格专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="贝拉swag 舞台表演瞬间，紫粉色灯光下的自信站姿" width="900" height="1125" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">认识贝拉swag</h2>
+        <p>贝拉swag的成长路径并不依赖单一标签。她把对节奏、动作与镜头的理解融合成一套可辨识的表达方式：干净利落，却在细节处留有余味。无论是短视频里的即兴片段，还是线下活动的完整呈现，贝拉swag都保持同一套审美标准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">表达内核</span>
+          <h3>真实先于完美</h3>
+          <p>贝拉swag拒绝过度修饰的表演感。她更愿意保留呼吸、停顿与临场反应，让观众看到完整的人，而不是被剪裁过的片段。这种取舍也让贝拉swag的作品拥有了更持久的讨论空间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">风格语言</span>
+          <h3>节奏与轮廓并重</h3>
+          <p>贝拉swag擅长用轮廓清晰的服装和强对比配色构建视觉重心，再用动作的断点制造层次。她的镜头语言偏向利落剪辑，避免多余铺陈，让贝拉swag的每一次出场都具备可记忆的切面。</p>
+        </article>
+        <article class="card">
+          <span class="tag">协作方式</span>
+          <h3>与团队共创</h3>
+          <p>贝拉swag常与编舞、摄影和造型团队共同打磨内容。她习惯在前期就把意图说清楚，再在现场留出即兴空间。这样的协作让贝拉swag的项目既有稳定性，也保留了足够的鲜活度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Works</span>
+        <h2 id="worksTitle">贝拉swag作品档案</h2>
+        <p>这里汇集了贝拉swag近两年的主要项目。可以用标签筛选，也可以直接搜索关键词，快速定位你感兴趣的内容。每一条都标注了类型与年份，方便按需查阅。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="舞台" aria-pressed="false">舞台</button>
+        <button class="chip" data-tag="街拍" aria-pressed="false">街拍</button>
+        <button class="chip" data-tag="跨年" aria-pressed="false">跨年</button>
+        <button class="chip" data-tag="专访" aria-pressed="false">专访</button>
+      </div>
+      <div class="search-row">
+        <input type="search" id="workSearch" placeholder="搜索作品名称或关键词，例如：跨年、街拍" aria-label="搜索贝拉swag作品">
+        <span class="hint" id="searchHint">输入后将实时筛选下方的贝拉swag作品卡片。</span>
+      </div>
+      <div class="grid-3" id="workList">
+        <article class="work-card" data-tag="舞台" data-title="夜色主舞台 现场片段">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="贝拉swag 在夜色主舞台完成的高强度动作演出" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>夜色主舞台｜现场片段</h3>
+            <p>贝拉swag以连续高密度动作为主线，整段作品没有多余过渡，用节奏断点完成情绪推进。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" data-count="318" aria-pressed="false">♡ <span>318</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="街拍" data-title="城市边缘 街拍系列">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="贝拉swag 城市边缘街拍系列中的高对比配色造型" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>城市边缘｜街拍系列</h3>
+            <p>这组影像由贝拉swag与摄影团队在清晨完成，光影过渡直接，服装轮廓成为画面重心。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" data-count="274" aria-pressed="false">♡ <span>274</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="跨年" data-title="跨年倒数 特别企划">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="贝拉swag 跨年特别企划中的舞台灯光与人群氛围" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>跨年倒数｜特别企划</h3>
+            <p>以时间倒数为结构，贝拉swag把整段表演拆成三段递进，最后一跃完成全篇收束。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" data-count="402" aria-pressed="false">♡ <span>402</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="专访" data-title="幕后对谈 专访特辑">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="贝拉swag 在专访特辑中分享创作思路的现场" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <h3>幕后对谈｜专访特辑</h3>
+            <p>贝拉swag在这场对谈中谈了节奏设计的来源，以及如何在有限时长里保留情绪密度。</p>
+            <div class="work-meta">
+              <button class="mini-btn like-btn" data-count="189" aria-pressed="false">♡ <span>189</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Analysis</span>
+        <h2 id="styleTitle">贝拉swag风格解析</h2>
+        <p>贝拉swag的风格可以从色彩、动作与镜头三个维度拆解。这套方法并非固定模板，而是随着项目类型不断调整的活体结构，也正因如此，贝拉swag的每一条内容都能保持独立辨识度。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">色彩</span>
+          <h3>强对比作为锚点</h3>
+          <p>贝拉swag偏爱紫、粉与深蓝的碰撞，用高饱和色块在画面中建立视觉重心。背景越是克制，主体越显清晰。这种节奏感让贝拉swag的作品在信息流里具备较强的停顿能力。</p>
+        </article>
+        <article class="card">
+          <span class="tag">动作</span>
+          <h3>断点比连贯更重要</h3>
+          <p>贝拉swag习惯在动作中设置短促停顿，让节奏产生呼吸感。观众会在停顿处记住轮廓，再被下一段推进带走。这种处理方式也被贝拉swag应用于舞台与街拍两种截然不同的场景。</p>
+        </article>
+        <article class="card">
+          <span class="tag">镜头</span>
+          <h3>靠剪辑完成叙事</h3>
+          <p>贝拉swag的剪辑偏好干净切点，避免重复铺陈。信息通过画面顺序传递，而不是依赖字幕解释。这样的镜头语言让贝拉swag的作品在回看时仍有新的发现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">贝拉swag成长轨迹</h2>
+        <p>这些节点记录了贝拉swag从尝试到稳定的过程，也解释了品牌如今的内容结构从何而来。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <b>2023 · 起步</b>
+          <span>贝拉swag开始持续发布短视频，确立以节奏为核心的表达方向，尝试在有限时长内完成完整情绪。</span>
+        </li>
+        <li>
+          <b>2024 · 成型</b>
+          <span>贝拉swag与固定团队合作，形成色彩、动作与剪辑三位一体的制作流程，作品辨识度明显提升。</span>
+        </li>
+        <li>
+          <b>2025 · 拓展</b>
+          <span>贝拉swag参与线下舞台与品牌活动，把镜头前的表达力迁移到现场空间，获得更丰富的反馈。</span>
+        </li>
+        <li>
+          <b>2026 · 沉淀</b>
+          <span>贝拉swag整理作品档案与风格方法论，开始以专题形式输出内容，与关注者建立更稳定的交流节奏。</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="bandTitle">加入贝拉swag的长期交流圈</h2>
+          <p>关注贝拉swag的最新动态，参与选题投票与作品首映讨论。你的每一次反馈都会进入贝拉swag的下一轮创作清单。这里没有复杂流程，只需要留下一个真实的意见。</p>
+        </div>
+        <div class="band-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">投稿与建议入口</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于贝拉swag的常见问题</h2>
+        <p>以下问题来自关注者最常提出的疑问，涵盖内容来源、参与方式与更新节奏。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">贝拉swag的作品会定期更新吗？</button>
+        <div class="faq-a"><p>贝拉swag以项目制推进内容，通常在完成一个完整专题后集中发布。平均每月保持一到两个更新周期，跨年与专题企划期间会适当加密。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与贝拉swag的选题讨论？</button>
+        <div class="faq-a"><p>你可以通过页面下方的投稿入口提交想法。贝拉swag会定期整理关注者提出的议题，把其中具备可行性的方向纳入下一轮创作计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">贝拉swag的风格会一直保持不变吗？</button>
+        <div class="faq-a"><p>贝拉swag保持的是表达方式的基本盘，而非具体形式。色彩与动作语言会随项目类型调整，但真实、利落与清晰始终是贝拉swag坚持的底线。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以转载或合作贝拉swag的内容吗？</button>
+        <div class="faq-a"><p>贝拉swag欢迎内容层面的交流与合作。请在投稿入口说明用途与场景，团队会结合具体需求给出回复。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="join">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>贝拉swag</h3>
+        <p style="color:#b9b1dc;font-size:.93rem">贝拉swag是一个聚焦舞台表达与潮流态度的原创品牌，持续输出真实、利落、可记忆的内容。页面内容围绕贝拉swag的作品档案、风格解析与交流入口展开。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#about">关于贝拉swag</a>
+        <a href="#works">作品档案</a>
+        <a href="#style">风格解析</a>
+        <a href="#timeline">成长轨迹</a>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到顶部</a>
+        <a href="#join">投稿入口</a>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 贝拉swag · 潮流表达与舞台风格档案</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿与建议</h3>
+    <p>欢迎留下你对贝拉swag内容的建议或合作意向。你可以关注贝拉swag的后续更新，团队会在整理选题时参考大家的反馈。</p>
+    <button class="close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"贝拉swag",
+  "url":"https://example.com/beila-swag",
+  "description":"贝拉swag 是一个聚焦舞台表达与潮流态度的原创品牌，提供贝拉swag作品档案、风格解析与粉丝交流入口。",
+  "foundingDate":"2023",
+  "sameAs":["https://example.com/beila-swag"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#workList .work-card');
+  var search=document.getElementById('workSearch');
+  var hint=document.getElementById('searchHint');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var okTag=(activeTag==='全部')||(c.dataset.tag===activeTag);
+      var text=(c.dataset.title+' '+c.textContent).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(kw||activeTag!=='全部'){
+      hint.textContent=visible>0?('已为贝拉swag筛选出 '+visible+' 条相关内容。'):'没有找到匹配的贝拉swag内容，试试其他关键词。';
+    }else{
+      hint.textContent='输入后将实时筛选下方的贝拉swag作品卡片。';
+    }
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      activeTag=ch.dataset.tag;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.count,10);
+      var span=btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent='♡ ';
+        span.textContent=base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent='♥ ';
+        span.textContent=base+1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏该贝拉swag作品':'已收藏该贝拉swag作品');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.style.maxHeight=expanded?'0px':(panel.scrollHeight+'px');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    mask.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)mask.classList.remove('open');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')mask.classList.remove('open');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('贝拉swag页面链接已复制');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('贝拉swag页面链接已复制');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
