@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主播定制舞蹈视频网站_专属编舞点舞拍摄_私人舞蹈视频制作</title>
+<meta name="description" content="主播定制舞蹈视频网站，提供专属编舞、私人点舞与高清舞蹈视频拍摄，主播定制舞蹈视频服务流程透明、交付快捷、风格多样。">
+<meta name="keywords" content="主播定制舞蹈视频网站,主播定制舞蹈视频,定制舞蹈视频,私人点舞,专属编舞,舞蹈视频拍摄">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="主播定制舞蹈视频网站_专属编舞点舞拍摄_私人舞蹈视频制作">
+<meta property="og:description" content="主播定制舞蹈视频网站，提供专属编舞、私人点舞与高清舞蹈视频拍摄，服务流程透明、交付快捷。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-deep:#173a9b;
+  --brand-soft:#e8eeff;
+  --accent:#ff7a59;
+  --ink:#141a2a;
+  --ink-2:#3c465e;
+  --muted:#6b7488;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,58,155,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{font-size:1.06rem;font-weight:800;letter-spacing:.4px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo span.sub{display:none}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;justify-content:center;
+  background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .65rem;cursor:pointer;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.mobile-panel{display:none}
+.banner-note{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eaf0ff;font-size:.86rem;text-align:center;padding:.45rem 1rem;
+}
+.banner-note strong{color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60vw 40vw at 85% 10%,rgba(255,122,89,.22),transparent 60%),
+    radial-gradient(50vw 40vw at 5% 90%,rgba(47,107,255,.28),transparent 62%),
+    linear-gradient(160deg,#0f1b3d 0%,#17306b 55%,#22489c 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd7a8}
+.hero p.lead{font-size:1.02rem;color:#d6e0ff;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1200;box-shadow:0 8px 22px rgba(255,122,89,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#ff8f73}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-line{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.stat span{font-size:.83rem;color:#b9c8f0}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1rem;box-shadow:0 20px 45px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:#c6d3fb;margin-top:.65rem;text-align:center}
+
+/* sections */
+section{padding:3.4rem 0}
+section.alt{background:var(--card)}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--ink)}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+.chip{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;font-weight:700;padding:.22rem .7rem;border-radius:999px;margin-bottom:.65rem;letter-spacing:.5px}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(23,58,155,.16);border-color:#c3d2ff}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card .price{display:block;margin-top:.9rem;font-weight:800;color:var(--brand-deep)}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.7rem;
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,255,.18)}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;font-family:inherit;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;color:var(--muted);font-size:.93rem;padding:.8rem 0}
+
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+.work:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(23,58,155,.18)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{margin:0 0 .4rem;font-size:1rem}
+.work-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.pill{background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#ffe9e2;border-color:#ffb39e;color:#c2410c}
+.icon-btn.saved{background:#e8f0ff;border-color:#a8c0ff;color:var(--brand-deep)}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.25rem;
+  width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(47,107,255,.35);
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);text-align:left}
+
+/* 文章/资讯 */
+.news-list{display:grid;gap:1rem}
+.news{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;box-shadow:var(--shadow);display:grid;grid-template-columns:auto 1fr;gap:1rem}
+.news .date{font-size:.8rem;color:var(--muted);font-weight:700;letter-spacing:.4px;white-space:nowrap}
+.news h3{margin:0 0 .3rem;font-size:1rem}
+.news p{margin:0;font-size:.91rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .arrow{transition:transform .2s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.92rem;border-top:1px dashed var(--line)}
+.faq-item.open .faq-a{display:block;padding-top:.9rem}
+
+/* 评论/互动 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.comment-box{margin-top:1rem;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.comment-item{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.comment-item:last-child{border-bottom:0}
+.comment-item b{color:var(--ink)}
+
+/* 表单 */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem;color:var(--ink-2)}
+.field input,.field select,.field textarea{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:11px;font-size:.94rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,255,.16)}
+.field textarea{min-height:110px;resize:vertical}
+.form-msg{font-size:.88rem;margin-top:.5rem;color:#0b7a45;font-weight:700;display:none}
+.info-list{list-style:none;padding:0;margin:0}
+.info-list li{padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.93rem;color:var(--ink-2)}
+.info-list li:last-child{border-bottom:0}
+.info-list b{color:var(--ink);display:block;font-size:.95rem}
+
+/* footer */
+.site-footer{background:#0f1b3d;color:#b9c8f0;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#c9d6f7}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8fa2d0;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  max-width:88vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,20,44,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .8rem;font-size:1.1rem}
+.modal p{margin:0 0 1.1rem;font-size:.93rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(47,107,255,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.work-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{display:none}
+  .main-nav.open{
+    display:block;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(23,58,155,.14);padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open ul{flex-direction:column;gap:.2rem}
+  .main-nav.open a{padding:.7rem .8rem}
+  .hero{padding:3rem 0 2.6rem}
+  .grid-3,.grid-2,.work-grid,.steps,.footer-grid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr;gap:.4rem}
+  section{padding:2.5rem 0}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.28rem}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"主播定制舞蹈视频网站",
+      "url":"https://www.example.com/",
+      "description":"主播定制舞蹈视频网站，提供专属编舞、私人点舞与高清舞蹈视频拍摄服务。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"主播定制舞蹈视频网站",
+      "url":"https://www.example.com/",
+      "description":"专注主播定制舞蹈视频的全流程服务平台，涵盖专属编舞、私人点舞、舞蹈视频拍摄与后期交付。",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"客户服务",
+        "telephone":"400-800-1234",
+        "areaServed":"CN",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"主播定制舞蹈视频的交付周期是多久？",
+          "acceptedAnswer":{"@type":"Answer","text":"常规私人点舞类定制舞蹈视频，从确认需求到成片交付一般为5至7个工作日；加急单可在48小时内完成，具体以排期确认为准。"}
+        },
+        {
+          "@type":"Question",
+          "name":"定制舞蹈视频支持哪些舞蹈风格？",
+          "acceptedAnswer":{"@type":"Answer","text":"涵盖国风古典、爵士、街舞、拉丁、甜酷女团、hiphop、民族舞等常见风格，也可按主播个人定位做风格融合与专属编舞。"}
+        },
+        {
+          "@type":"Question",
+          "name":"定制舞蹈视频可以商用或直播使用吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可按需求选择个人展示授权或直播、短视频平台发布授权，定稿前会确认使用范围与授权条款。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="主播定制舞蹈视频网站首页"><span class="dot" aria-hidden="true"></span>主播定制舞蹈视频网站</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单"><i></i><i></i><i></i></button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">定制服务</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#stories">行业洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="banner-note" role="note">2026 冬季排期开放中 · <strong>首批加急名额每日 6 单</strong> · 专属编舞与私人点舞同步接受预约</div>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>主播<em>定制舞蹈视频</em>网站<br>让每一支舞都贴合你的风格</h1>
+        <p class="lead">面向直播主播、内容创作者与个人用户的定制舞蹈视频服务。从需求沟通、专属编舞、私人点舞，到棚拍与后期调色，全流程由同一支团队跟进。你只需要说明想要的风格与节奏，剩下的交给专业编导与舞者。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">立即预约定制</a>
+          <a class="btn btn-ghost" href="#works">查看作品案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2600+</b><span>累计交付定制舞蹈视频</span></div>
+          <div class="stat"><b>320+</b><span>合作编舞师与舞者</span></div>
+          <div class="stat"><b>98.6%</b><span>客户复购与转介绍</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=900&q=70" alt="主播定制舞蹈视频棚拍现场，编舞师与舞者正在排练专属舞蹈动作" loading="eager" width="900" height="675">
+        <figcaption>定制舞蹈视频棚拍现场 · 专属编舞排练</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="chip">定制服务</span>
+        <h2>主播定制舞蹈视频的六类服务方向</h2>
+        <p>不同主播对舞蹈视频的需求差异很大：有人需要突出个人形象的专属编舞，有人希望按指定歌曲做私人点舞，也有人要批量产出直播间的暖场素材。我们把服务拆成清晰的模块，方便你按需组合。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">♪</div>
+          <h3>专属编舞定制</h3>
+          <p>根据主播人设、音色气质与直播间节奏原创编舞，动作难度可按镜头表现力调整，确保成片既有辨识度又能稳定完成。</p>
+          <span class="price">预约制 · 5 个工作日</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">★</div>
+          <h3>私人点舞拍摄</h3>
+          <p>用户指定歌曲或舞种，由舞者完成单人舞蹈演绎并高清拍摄，适合生日礼物、告白、打赏答谢等个性化场景。</p>
+          <span class="price">定制报价 · 3 天起</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">▶</div>
+          <h3>直播暖场短视频</h3>
+          <p>一次拍摄产出多条竖屏短舞蹈素材，用于直播间开场、整点提醒与短视频账号更新，节奏轻快、剪辑利落。</p>
+          <span class="price">套餐制 · 一次拍摄多条</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>双人舞与合舞演绎</h3>
+          <p>适合搭档主播、双人直播间或情侣内容，强调互动感与眼神交流，后期加入节奏点切镜，突出配合默契。</p>
+          <span class="price">预约制 · 7 个工作日</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>动作教学与跟练</h3>
+          <p>面向想自己上镜的主播，提供拆解式动作教学视频与逐句跟练版本，帮助快速掌握一支完整舞蹈。</p>
+          <span class="price">课时制 · 按支计费</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>品牌宣传舞蹈片</h3>
+          <p>为品牌活动、新品发布与线下演出制作舞蹈视频，含分镜设计、场地协调与多机位拍摄，成片可直接投放。</p>
+          <span class="price">项目制 · 按需求评估</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="chip">作品案例</span>
+        <h2>近期定制舞蹈视频作品与筛选</h2>
+        <p>可按舞种标签或关键词筛选，快速找到与你需求接近的案例。每个案例都标注了适用场景与拍摄形式，方便评估风格是否匹配。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="workSearch" class="skip">搜索定制舞蹈视频案例</label>
+        <input type="search" id="workSearch" placeholder="搜索案例，例如：国风、爵士、直播间" autocomplete="off">
+        <button class="tag-btn active" data-tag="all" type="button">全部</button>
+        <button class="tag-btn" data-tag="国风" type="button">国风</button>
+        <button class="tag-btn" data-tag="爵士" type="button">爵士</button>
+        <button class="tag-btn" data-tag="街舞" type="button">街舞</button>
+        <button class="tag-btn" data-tag="私人点舞" type="button">私人点舞</button>
+        <button class="tag-btn" data-tag="直播素材" type="button">直播素材</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-tags="国风 专属编舞 直播间">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=70" alt="国风古典舞定制舞蹈视频拍摄，舞者身着青蓝舞裙在棚内演绎水袖动作" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>国风水袖 · 直播间开场定制</h3>
+            <p>为一位古风歌系主播定制的开场舞，节奏由缓入快，前段突出静态造型，后段加入转身与水袖抛掷，适合直播间灯光偏暖的场景。</p>
+            <div class="work-meta">
+              <span class="pill">国风</span><span class="pill">专属编舞</span>
+              <button class="icon-btn like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="爵士 直播素材 竖屏">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="爵士舞定制舞蹈视频拍摄片段，舞者在彩色灯光下完成连贯转身动作" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>爵士甜酷 · 整点暖场短舞</h3>
+            <p>一次拍摄剪出四条竖屏短视频，每条约 12 秒，动作集中在肩部与胯部线条，方便作为直播间整点提醒素材循环使用。</p>
+            <div class="work-meta">
+              <span class="pill">爵士</span><span class="pill">直播素材</span>
+              <button class="icon-btn like-btn" type="button" data-count="94">♡ 94</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="街舞 私人点舞">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="街舞风格私人点舞视频，舞者在工业风场地完成地面定格动作" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>街舞 Freestyle · 私人点舞礼物</h3>
+            <p>客户指定曲目与舞种，为答谢长期支持的主播定制个人纪念视频，拍摄采用低角度跟拍，强调脚步节奏与定格瞬间。</p>
+            <div class="work-meta">
+              <span class="pill">街舞</span><span class="pill">私人点舞</span>
+              <button class="icon-btn like-btn" type="button" data-count="173">♡ 173</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="国风 专属编舞">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="国风团扇舞定制舞蹈视频，舞者手持团扇做半身构图演绎" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>团扇慢舞 · 人设强化版</h3>
+            <p>为偏温柔气质的主播设计，全程半身构图，动作幅度收窄，重点呈现手部线条与眼神，成片适合作为主页置顶视频。</p>
+            <div class="work-meta">
+              <span class="pill">国风</span><span class="pill">专属编舞</span>
+              <button class="icon-btn like-btn" type="button" data-count="141">♡ 141</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="爵士 直播素材">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="爵士舞直播素材定制拍摄，舞者在白色背景前完成连贯地板动作" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>白棚极简 · 爵士循环短舞</h3>
+            <p>白色背景与单一主光，动作设计首尾衔接可循环播放，适合长时间挂屏，画面上方预留文字区用于放直播间提示语。</p>
+            <div class="work-meta">
+              <span class="pill">爵士</span><span class="pill">直播素材</span>
+              <button class="icon-btn like-btn" type="button" data-count="88">♡ 88</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="私人点舞 街舞">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=70" alt="私人点舞定制视频拍摄，双人舞者在街头场景完成合舞配合" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>街头合舞 · 双人点舞定制</h3>
+            <p>为双人直播间设计的互动舞蹈，中途设置两次对拍动作，后期加入节奏点切镜，成片时长控制在 45 秒内。</p>
+            <div class="work-meta">
+              <span class="pill">私人点舞</span><span class="pill">街舞</span>
+              <button class="icon-btn like-btn" type="button" data-count="156">♡ 156</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的案例，试试换一个标签或缩短搜索词。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="chip">服务流程</span>
+        <h2>从需求确认到成片交付的四步流程</h2>
+        <p>流程透明是定制舞蹈视频服务的基本要求。每个阶段都有明确的确认节点，避免来回返工，也让交付时间更可控。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>填写风格、时长、使用场景与参考曲目。顾问会电话核实人设定位，并给出编舞方向与预算建议。</p>
+        </article>
+        <article class="step">
+          <h3>方案与编舞</h3>
+          <p>确认排期后由编舞师出动作小样，选定音乐再进入正式排练。此时可调整难度与镜头表现重点。</p>
+        </article>
+        <article class="step">
+          <h3>棚拍或外景拍摄</h3>
+          <p>按方案准备灯光、服装与机位，多机位分镜拍摄。现场提供动作提示与走位指导，减少重拍次数。</p>
+        </article>
+        <article class="step">
+          <h3>后期与交付</h3>
+          <p>剪辑、调色、节奏对齐与字幕包装，成片提供横屏与竖屏两种版本，附源文件与授权说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="chip">行业洞察</span>
+        <h2>主播定制舞蹈视频的趋势与实用建议</h2>
+        <p>舞蹈视频早已不是单纯的才艺展示，它承担着人设强化、内容更新与直播氛围营造的多重作用。以下内容来自一线项目的经验沉淀。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="date">2026 / 11</div>
+          <div>
+            <h3>为什么主播更愿意选择专属编舞而不是套用成品舞</h3>
+            <p>成品舞的传播已经趋于饱和，同款动作在同一时间段被大量使用，观众容易产生疲劳。专属编舞的价值在于动作记忆点与主播本人的气质绑定，观众看过一次就能联想到具体的人，这比单纯追求难度更能形成长期辨识度。另外，编舞师会根据镜头景别与直播间布光调整动作幅度，减少在竖屏画面里被切掉手脚的情况。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">2026 / 10</div>
+          <div>
+            <h3>私人点舞的需求正在从礼物场景向日常互动延伸</h3>
+            <p>早期的私人点舞多集中在生日、纪念日等一次性礼物场景，如今出现了更稳定的日常需求：粉丝群体联合点舞、直播间冲榜答谢、节日主题合集。这类需求对交付速度更敏感，因此我们在流程上把常规曲库与标准拍摄模板前置，把定制动作集中在开场与结尾两个高潮点，用更短的周期满足交付要求。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">2026 / 09</div>
+          <div>
+            <h3>竖屏舞蹈视频的构图要点：留白比拉近更重要</h3>
+            <p>不少主播误以为人物占画面越大越好，实际上竖屏构图中，头顶与脚下各留出约十分之一的空间更有利于动作完成，也方便后期在顶部叠加直播间信息。建议拍摄定制舞蹈视频时同步录制一条横屏版本，用于主页封面或平台推荐位，一次拍摄两种用途，性价比更高。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">2026 / 08</div>
+          <div>
+            <h3>定制舞蹈视频的版权与授权，签单前要确认的三件事</h3>
+            <p>第一是音乐授权范围，商用曲目与平台曲库曲目的可用场景不同；第二是成片使用期限与平台范围，是否包含直播挂屏与商业投放；第三是编舞动作的二次使用约定，比如是否允许拆解为教学视频。把这三项写进确认单，后续合作会顺畅很多。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="chip">常见问题</span>
+        <h2>关于定制舞蹈视频的常见疑问</h2>
+        <p>点击问题可展开查看详细说明，如果仍有疑问，可通过下方预约表单留言，顾问会在工作时间内回复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">主播定制舞蹈视频的交付周期是多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规私人点舞类定制舞蹈视频，从确认需求到成片交付一般为 5 至 7 个工作日；专属编舞因涉及原创动作设计，通常需要 7 至 10 个工作日。加急单可在 48 小时内完成，需按当日排期确认。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">定制舞蹈视频支持哪些舞蹈风格？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">涵盖国风古典、爵士、街舞、拉丁、甜酷女团、hiphop 与民族舞等常见风格。也可以按主播个人定位做风格融合，例如国风与电子乐混搭、爵士与街舞段落交替，编舞师会在方案阶段给出可行性说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片可以用于直播和短视频平台吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">可按需求选择授权范围，包括个人展示、直播挂屏、短视频平台发布以及商业投放。不同范围对应不同的音乐授权方式，确认单中会写明，避免后续使用产生争议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我本人不会跳舞，能拍定制舞蹈视频吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。私人点舞与专属编舞都支持由签约舞者代为演绎，你只需要确认风格与曲目。如果希望自己出镜，我们也提供拆解式动作教学与跟练版本，帮助你按自己的节奏完成拍摄。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄场地和服装需要自己准备吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规棚拍场景由我们提供，包括基础灯光与背景。服装造型可根据方案协助挑选或提供租赁渠道。外景拍摄会提前确认天气与场地许可，费用在方案中一并列明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="chip">预约咨询</span>
+        <h2>预约你的专属舞蹈视频方案</h2>
+        <p>填写需求后，顾问会在 2 小时内（工作时间）与你联系，确认风格方向、预算区间与拍摄排期。所有沟通内容仅用于本次服务。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="bookForm" novalidate>
+          <div class="field">
+            <label for="fName">称呼</label>
+            <input id="fName" name="name" type="text" placeholder="例如：王主播" required>
+          </div>
+          <div class="field">
+            <label for="fPhone">联系方式</label>
+            <input id="fPhone" name="phone" type="tel" placeholder="手机号或微信" required>
+          </div>
+          <div class="field">
+            <label for="fType">定制类型</label>
+            <select id="fType" name="type">
+              <option>专属编舞</option>
+              <option>私人点舞</option>
+              <option>直播暖场短视频</option>
+              <option>双人舞与合舞</option>
+              <option>动作教学与跟练</option>
+              <option>品牌宣传舞蹈片</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fDesc">需求描述</label>
+            <textarea id="fDesc" name="desc" placeholder="曲目、喜欢的舞种、期望时长、使用场景等"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-msg" id="formMsg">已收到你的预约，顾问会尽快联系你。</p>
+        </form>
+        <div>
+          <div class="card">
+            <h3>服务与响应</h3>
+            <ul class="info-list">
+              <li><b>咨询时间</b>周一至周日 09:00 - 22:00</li>
+              <li><b>加急通道</b>每日开放 6 个加急名额，需提前确认排期</li>
+              <li><b>拍摄地点</b>自有棚拍场地，支持外景协调</li>
+              <li><b>售后调整</b>成片交付后 7 日内提供一次免费微调</li>
+            </ul>
+          </div>
+          <div class="interact">
+            <button class="btn btn-line" id="copyBtn" type="button">复制页面链接</button>
+            <button class="btn btn-line" id="shareBtn" type="button">分享需求给顾问</button>
+            <button class="btn btn-line" id="reportBtn" type="button">提交纠错反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>主播定制舞蹈视频网站</h4>
+        <p>专注主播定制舞蹈视频的全流程服务，提供专属编舞、私人点舞、直播素材与品牌舞蹈片，帮助内容创作者建立稳定的视觉风格。</p>
+      </div>
+      <div>
+        <h4>服务栏目</h4>
+        <ul>
+          <li><a href="#services">专属编舞定制</a></li>
+          <li><a href="#services">私人点舞拍摄</a></li>
+          <li><a href="#services">直播暖场短视频</a></li>
+          <li><a href="#services">动作教学与跟练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#stories">行业洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>咨询热线：400-800-1234</li>
+          <li>合作邮箱：service@example.com</li>
+          <li>服务时间：09:00 - 22:00</li>
+          <li><a href="#contact">在线预约表</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 主播定制舞蹈视频网站 版权所有</span>
+      <span>定制舞蹈视频 · 专属编舞 · 私人点舞 · 舞蹈视频拍摄</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈已提交</h3>
+    <p id="modalText">感谢你的反馈，我们会对相关内容进行核查与修正。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动高亮当前导航 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('workSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var emptyTip = document.getElementById('filterEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tags = w.getAttribute('data-tags') || '';
+      var text = (w.textContent || '').toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        count -= 1;
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + count;
+      }else{
+        count += 1;
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + count;
+        showToast('已点赞，感谢你的喜欢');
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 表单提交 */
+  var form = document.getElementById('bookForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName');
+    var phone = document.getElementById('fPhone');
+    if(!name.value.trim() || !phone.value.trim()){
+      showToast('请填写称呼与联系方式');
+      (name.value.trim() ? phone : name).focus();
+      return;
+    }
+    formMsg.style.display = 'block';
+    showToast('预约已提交，顾问会尽快联系你');
+    form.reset();
+    setTimeout(function(){ formMsg.style.display = 'none'; }, 5000);
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, fallback);
+    }else{ fallback(); }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成专属分享文案，请将链接发送给顾问');
+  });
+
+  /* 举报/纠错弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    document.getElementById('modalTitle').textContent = '纠错反馈已提交';
+    document.getElementById('modalText').textContent = '感谢你帮助我们改进内容。我们会在 1 个工作日内核查你反馈的舞蹈视频案例描述是否准确。';
+    mask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ mask.classList.remove('show'); } });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
